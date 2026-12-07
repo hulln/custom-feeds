@@ -5,9 +5,197 @@
     <link>https://mailman.ijs.si/pipermail/slovlit/</link>
     <description>Neuradni RSS za javni arhiv poštnega seznama SlovLit.</description>
     <language>sl</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:05:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:51:28 +0000</lastBuildDate>
     <generator>Custom Feeds – SlovLit</generator>
     <atom:link href="https://raw.githubusercontent.com/hulln/custom-feeds/main/slovlit/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[SlovLit] Bralni korpus ARTUR -- Parada mladih -- Re: Matjaž Kmecl</title>
+      <link>https://mailman.ijs.si/pipermail/slovlit/2026/008985.html</link>
+      <guid isPermaLink="false">urn:slovlit:008985:fulltext-v2</guid>
+      <pubDate>07 Dec 2026 10:04:42 +0100</pubDate>
+      <description>Od: Tomaž Savodnik &lt;tomaz na zid.si&gt;
+Date: V ned., 6. dec. 2026 ob 21:35
+Subject: [SDJT-L] Objava: ARTUR-B-Prosodic-Companion (prozodični
+spremljevalni nabor za ARTUR 1.0)
+
+Spoštovani, z veseljem sporočamo, da smo na platformi Hugging Face
+objavili prvo različico odprtodostopnega spremljevalnega nabora
+ARTUR-B-Prosodic-Companion, zasnovanega na branem delu govornega
+korpusa ARTUR 1.0:
+https://huggingface.co/datasets/zID4si/ARTUR-B-Prosodic-Companion
+
+Nabor je nastal na temeljih korpusa ARTUR 1.0 (Verdonik idr.,
+CLARIN.SI) ter ob uporabi orodij za vsiljeno poravnavo (Križaj idr.),
+leksikona Sloleks 3.1, modelov CLASSLA in osnovnega modela
+w2v-bert-2.0. Objavljen je pod licenco CC BY-SA 4.0.
+
+Nabor obsega tri podnabore, pri čemer je mogoče vse zvočne primere
+(izključno polnoletnih govorcev) neposredno poslušati v brskalniku
+prek vmesnika Hugging Face Dataset Viewer. Podnabor prosodic_showcase
+(24 preverjenih posnetkov) prikazuje naglasni in glasovni
+(prozodično-segmentni) zapis slovenskega govora neposredno iz zvoka,
+vključno z ozkimi in širokimi samoglasniki, zlogotvornim r-jem,
+naglašenim in nenaglašenim polglasnikom ter razločevanjem homografov
+(npr. gori) in naglasnih dvojnic (npr. megla). Podnabor divergences
+(30 preverjenih posnetkov) predstavlja konkretne primere leksikalnih
+in oblikoslovnih razhajanj med zvokom in prepisom ter pravopisnih
+odstopanj kot prikaz možnosti avtomatske diagnostike govornih
+korpusov. Podnabor technical_flags (999 vrstic metapodatkov brez
+zvoka) pa prinaša pregled tehničnih oznak poravnave in prepisov v
+pomoč uporabnikom ter skrbnikom korpusa.
+
+Z objavo želimo odpreti razpravo in povabiti raziskovalce,
+jezikoslovce ter akademsko skupnost k pregledu in sodelovanju. V
+naslednji fazi raziskujemo možnost razširitve pristopa na spontani in
+parlamentarni govor (npr. ARTUR-P, ParlaSpeech-SI) ter sistematično
+analizo pokrajinskih in narečnih glasovno-prozodičnih posebnosti.
+
+Veseli bomo vseh povratnih informacij, pripomb, jezikoslovnih opažanj
+in pobud za sodelovanje. Lepo vabljeni k ogledu in poslušanju!
+
+Lep pozdrav,
+Tomaž Savodnik
+Zavod za informacijsko družbo (zID)
+
+===
+
+From: "Huber, Damjan" &lt;damjan.huber na ff.uni-lj.si&gt;
+To: "slovlit na ijs.si" &lt;slovlit na ijs.si&gt;
+Date: Mon, 7 Dec 2026 08:44:33 +0000
+Subject: Vabilo na Parado mladih (63. SSJLK)
+
+Drage kolegice in kolegi! Ali ste ravnokar diplomirali, magistrirali
+ali doktorirali? Raziskujete na področju jezikoslovja, književnosti
+ali v kakšni drugi disciplini humanistike ali družboslovja? Ste prišli
+do zanimivih rezultatov? Če je tako, vas vabimo k sodelovanju na 63.
+seminarju slovenskega jezika, literature in kulture. Tema Seminarja je
+Slovenija in slovenščina med drugimi jeziki, literaturami in
+kulturami. Seminar prireja Center za slovenščino kot drugi in tuji
+jezik pri Oddelku za slovenistiko Filozofske fakultete Univerze v
+Ljubljani, potekal pa bo od 5. do 16. julija 2027. Udeleženci so tuji
+slovenistični strokovnjaki in študentje, program je sestavljen iz
+intenzivnih lektoratov, predavanj, delavnic in spremljevalnih
+strokovnih ter kulturnih prireditev
+(https://centerslo.si/seminar-sjlk/).
+
+Ponujamo 4 predavateljska mesta v seriji Parada mladih. Predvideni
+datum nastopa je četrtek, 15. 7. 2027. V 20-minutnem predavanju na
+razumljiv, argumentiran in kar se da dinamičen način predstavite svoje
+raziskovalne rezultate, povezane s krovno temo Seminarja. Poslušali
+vas bodo in se z vami pogovarjali seminaristi in domači strokovnjaki.
+Predavanje je v slovenščini.
+
+Če vas sodelovanje zanima, vas prosimo, da do 15. januarja 2027 na
+naslov damjan.huber na ff.uni-lj.si pošljete naslov in povzetek svojega
+predavanja (v obsegu do 3000 znakov) ter kratko samopredstavitev. O
+izboru vas bomo obvestili do 1. februarja 2027. Avtorice in avtorji
+sprejetih povzetkov boste morali najpozneje do 1. marca 2027
+pripraviti besedilo za monografijo (do 25.000 znakov s presledki), saj
+seminarska monografija izide pred prireditvijo.
+
+Izr. prof. dr. Nataša Pirih Svetina, predsednica 63. SSJLK, in doc.
+dr. Damjan Huber, organizator seminarja in vodja lektorjev na 63.
+SSJLK
+
+===
+
+https://sl.wikiversity.org/wiki/Objave:_Miran_Hladnik#2026 -- na vrhu
+seznama mojih letošnjih prispevkov so tudi trije o Matjažu Kmeclu (za
+Planinski vestnik, za Svobodno besedo in na pogrebu; re:
+https://mailman.ijs.si/pipermail/slovlit/2026/008970.html in prej).
+Nižje pa še kaj drugega. -- miran</description>
+      <content:encoded>Od: Tomaž Savodnik &lt;tomaz na zid.si&gt;
+Date: V ned., 6. dec. 2026 ob 21:35
+Subject: [SDJT-L] Objava: ARTUR-B-Prosodic-Companion (prozodični
+spremljevalni nabor za ARTUR 1.0)
+
+Spoštovani, z veseljem sporočamo, da smo na platformi Hugging Face
+objavili prvo različico odprtodostopnega spremljevalnega nabora
+ARTUR-B-Prosodic-Companion, zasnovanega na branem delu govornega
+korpusa ARTUR 1.0:
+https://huggingface.co/datasets/zID4si/ARTUR-B-Prosodic-Companion
+
+Nabor je nastal na temeljih korpusa ARTUR 1.0 (Verdonik idr.,
+CLARIN.SI) ter ob uporabi orodij za vsiljeno poravnavo (Križaj idr.),
+leksikona Sloleks 3.1, modelov CLASSLA in osnovnega modela
+w2v-bert-2.0. Objavljen je pod licenco CC BY-SA 4.0.
+
+Nabor obsega tri podnabore, pri čemer je mogoče vse zvočne primere
+(izključno polnoletnih govorcev) neposredno poslušati v brskalniku
+prek vmesnika Hugging Face Dataset Viewer. Podnabor prosodic_showcase
+(24 preverjenih posnetkov) prikazuje naglasni in glasovni
+(prozodično-segmentni) zapis slovenskega govora neposredno iz zvoka,
+vključno z ozkimi in širokimi samoglasniki, zlogotvornim r-jem,
+naglašenim in nenaglašenim polglasnikom ter razločevanjem homografov
+(npr. gori) in naglasnih dvojnic (npr. megla). Podnabor divergences
+(30 preverjenih posnetkov) predstavlja konkretne primere leksikalnih
+in oblikoslovnih razhajanj med zvokom in prepisom ter pravopisnih
+odstopanj kot prikaz možnosti avtomatske diagnostike govornih
+korpusov. Podnabor technical_flags (999 vrstic metapodatkov brez
+zvoka) pa prinaša pregled tehničnih oznak poravnave in prepisov v
+pomoč uporabnikom ter skrbnikom korpusa.
+
+Z objavo želimo odpreti razpravo in povabiti raziskovalce,
+jezikoslovce ter akademsko skupnost k pregledu in sodelovanju. V
+naslednji fazi raziskujemo možnost razširitve pristopa na spontani in
+parlamentarni govor (npr. ARTUR-P, ParlaSpeech-SI) ter sistematično
+analizo pokrajinskih in narečnih glasovno-prozodičnih posebnosti.
+
+Veseli bomo vseh povratnih informacij, pripomb, jezikoslovnih opažanj
+in pobud za sodelovanje. Lepo vabljeni k ogledu in poslušanju!
+
+Lep pozdrav,
+Tomaž Savodnik
+Zavod za informacijsko družbo (zID)
+
+===
+
+From: "Huber, Damjan" &lt;damjan.huber na ff.uni-lj.si&gt;
+To: "slovlit na ijs.si" &lt;slovlit na ijs.si&gt;
+Date: Mon, 7 Dec 2026 08:44:33 +0000
+Subject: Vabilo na Parado mladih (63. SSJLK)
+
+Drage kolegice in kolegi! Ali ste ravnokar diplomirali, magistrirali
+ali doktorirali? Raziskujete na področju jezikoslovja, književnosti
+ali v kakšni drugi disciplini humanistike ali družboslovja? Ste prišli
+do zanimivih rezultatov? Če je tako, vas vabimo k sodelovanju na 63.
+seminarju slovenskega jezika, literature in kulture. Tema Seminarja je
+Slovenija in slovenščina med drugimi jeziki, literaturami in
+kulturami. Seminar prireja Center za slovenščino kot drugi in tuji
+jezik pri Oddelku za slovenistiko Filozofske fakultete Univerze v
+Ljubljani, potekal pa bo od 5. do 16. julija 2027. Udeleženci so tuji
+slovenistični strokovnjaki in študentje, program je sestavljen iz
+intenzivnih lektoratov, predavanj, delavnic in spremljevalnih
+strokovnih ter kulturnih prireditev
+(https://centerslo.si/seminar-sjlk/).
+
+Ponujamo 4 predavateljska mesta v seriji Parada mladih. Predvideni
+datum nastopa je četrtek, 15. 7. 2027. V 20-minutnem predavanju na
+razumljiv, argumentiran in kar se da dinamičen način predstavite svoje
+raziskovalne rezultate, povezane s krovno temo Seminarja. Poslušali
+vas bodo in se z vami pogovarjali seminaristi in domači strokovnjaki.
+Predavanje je v slovenščini.
+
+Če vas sodelovanje zanima, vas prosimo, da do 15. januarja 2027 na
+naslov damjan.huber na ff.uni-lj.si pošljete naslov in povzetek svojega
+predavanja (v obsegu do 3000 znakov) ter kratko samopredstavitev. O
+izboru vas bomo obvestili do 1. februarja 2027. Avtorice in avtorji
+sprejetih povzetkov boste morali najpozneje do 1. marca 2027
+pripraviti besedilo za monografijo (do 25.000 znakov s presledki), saj
+seminarska monografija izide pred prireditvijo.
+
+Izr. prof. dr. Nataša Pirih Svetina, predsednica 63. SSJLK, in doc.
+dr. Damjan Huber, organizator seminarja in vodja lektorjev na 63.
+SSJLK
+
+===
+
+https://sl.wikiversity.org/wiki/Objave:_Miran_Hladnik#2026 -- na vrhu
+seznama mojih letošnjih prispevkov so tudi trije o Matjažu Kmeclu (za
+Planinski vestnik, za Svobodno besedo in na pogrebu; re:
+https://mailman.ijs.si/pipermail/slovlit/2026/008970.html in prej).
+Nižje pa še kaj drugega. -- miran</content:encoded>
+    </item>
     <item>
       <title>[SlovLit] Posebna številka revije Stridon -- Peticija: o pravopisu naj odloča stroka</title>
       <link>https://mailman.ijs.si/pipermail/slovlit/2026/008984.html</link>
@@ -4517,84 +4705,6 @@ Slovencev na Madžarskem. Sodelovala pa bo tudi mlada pevka Štefanija
 Dravecz. Dogodek soorganizirata Zveza Slovencev na Madžarskem in
 Slovenska matica. Izvedbo in posnetek dogodka je finančno podprl Urad
 Vlade Republike Slovenije za Slovence v zamejstvu in po svetu.</content:encoded>
-    </item>
-    <item>
-      <title>[SlovLit] Slovenske pisateljice v Buenos Airesu -- Prešernov rod -- Re: Popotovanje 2026</title>
-      <link>https://mailman.ijs.si/pipermail/slovlit/2026/008955.html</link>
-      <guid isPermaLink="false">urn:slovlit:008955:fulltext-v2</guid>
-      <pubDate>11 Nov 2026 09:36:16 +0100</pubDate>
-      <description>From: "Urh Ferlež  ツ ☼" &lt;ferlez.urh na gmail.com&gt;
-To: slovlit na ijs.si
-Date: Tue, 10 Nov 2026 20:16:01 +0100
-Subject: Slovenske pisateljice, tokrat v BA
-
-Slovensko kulturno društvo Triglav v Buenos Airesu, ki v prvi vrsti
-združuje potomce predvojnih slovenskih emigrantov, naslednjo soboto
-(14. 11., 15.30) gosti prireditev o slovenskih pisateljicah (na
-sporedu bodo dela Zofke Kveder, Alojzije Zupan Sosič, Saše Vegri,
-Svetlane Makarovič in še katere). Brala bo dr. Julia Sarachu
-Vodopivec, sicer predavateljica slovanskih književnosti na UBA in
-neumorna prevajalka slovenske literature v španščino. Najbrž je
-Slovlitovcev v Ameriki bolj malo, a je vseeno fino vedeti, da
-slovenska literatura živi tudi tam.
-
-Prilagam vabilo in prijazno pozdravljam iz špansko govoreče dežele
-malo bližje, z gostovanja na našem lektoratu v Granadi.
-
-Urh
-
-===
-
-https://humanlineage.org/en/person/HL6TB4NFGWQH/france-preseren --
-Prešernova žlahta na genealoškem portalu Human Lineage (avtor Michał
-Kurasiński) črpa iz Wikipodatkov in drugih zbirk osebnih podatkov.
-Spletišče, ki je še v zametku, spada v prozopografijo, vedo o
-zgodovinskih osebnostih. Gl. tudi pahljačo Prešernovih prednikov
-(https://humanlineage.org/en/person/HL6TB4NFGWQH/france-preseren?view=fan).
-In poskusi še z drugimi svetovnimi osebnostmi.
-
-===
-
-Slike z letošnjega popotovanja iz Litije do Čateža (re:
-https://mailman.ijs.si/pipermail/slovlit/2026/008936.html) so
-prispevali Urh Ferlež, Pia Glogovčan in drugi:
-https://slov.si/mh/galerije/litija_catez_2026/index.html</description>
-      <content:encoded>From: "Urh Ferlež  ツ ☼" &lt;ferlez.urh na gmail.com&gt;
-To: slovlit na ijs.si
-Date: Tue, 10 Nov 2026 20:16:01 +0100
-Subject: Slovenske pisateljice, tokrat v BA
-
-Slovensko kulturno društvo Triglav v Buenos Airesu, ki v prvi vrsti
-združuje potomce predvojnih slovenskih emigrantov, naslednjo soboto
-(14. 11., 15.30) gosti prireditev o slovenskih pisateljicah (na
-sporedu bodo dela Zofke Kveder, Alojzije Zupan Sosič, Saše Vegri,
-Svetlane Makarovič in še katere). Brala bo dr. Julia Sarachu
-Vodopivec, sicer predavateljica slovanskih književnosti na UBA in
-neumorna prevajalka slovenske literature v španščino. Najbrž je
-Slovlitovcev v Ameriki bolj malo, a je vseeno fino vedeti, da
-slovenska literatura živi tudi tam.
-
-Prilagam vabilo in prijazno pozdravljam iz špansko govoreče dežele
-malo bližje, z gostovanja na našem lektoratu v Granadi.
-
-Urh
-
-===
-
-https://humanlineage.org/en/person/HL6TB4NFGWQH/france-preseren --
-Prešernova žlahta na genealoškem portalu Human Lineage (avtor Michał
-Kurasiński) črpa iz Wikipodatkov in drugih zbirk osebnih podatkov.
-Spletišče, ki je še v zametku, spada v prozopografijo, vedo o
-zgodovinskih osebnostih. Gl. tudi pahljačo Prešernovih prednikov
-(https://humanlineage.org/en/person/HL6TB4NFGWQH/france-preseren?view=fan).
-In poskusi še z drugimi svetovnimi osebnostmi.
-
-===
-
-Slike z letošnjega popotovanja iz Litije do Čateža (re:
-https://mailman.ijs.si/pipermail/slovlit/2026/008936.html) so
-prispevali Urh Ferlež, Pia Glogovčan in drugi:
-https://slov.si/mh/galerije/litija_catez_2026/index.html</content:encoded>
     </item>
   </channel>
 </rss>
